@@ -42,11 +42,11 @@
   ].join('\n');
 
   var LINKS = [
-    ['/#services','Hiring'],
-    ['/#hr-advisory','HR Services'],
+    ['/#free-tool','Free Check'],
     ['/hr-toolkit','HR Toolkit'],
-    ['/#process','Process'],
-    ['/#engage','Engage'],
+    ['/#testimonials','Clients'],
+    ['/#services','Talent &amp; Hiring'],
+    ['/#hr-advisory','HR Services'],
     ['/#contact','Contact']
   ];
 
