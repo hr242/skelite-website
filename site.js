@@ -44,6 +44,7 @@
   var LINKS = [
     ['/#free-tool','Free Check'],
     ['/hr-toolkit','HR Toolkit'],
+    ['/for-consultants','For Consultants'],
     ['/#testimonials','Clients'],
     ['/#services','Talent &amp; Hiring'],
     ['/#hr-advisory','HR Services'],
@@ -70,7 +71,7 @@
     var hrs = [['/#hr-advisory', 'POSH Compliance Setup'], ['/#hr-advisory', 'HR Operations Setup'],
                ['/#hr-advisory', 'HR Compliance &amp; Policy'], ['/hr-toolkit', 'HR Toolkit']]
       .map(function (x) { return a(x[0], x[1]); }).join('');
-    var comp = [['/privacy-policy', 'Privacy Policy'], ['/refund-policy', 'Refund &amp; Cancellation Policy'],
+    var comp = [['/for-consultants', 'For HR Consultants'], ['/privacy-policy', 'Privacy Policy'], ['/refund-policy', 'Refund &amp; Cancellation Policy'],
                 ['/delivery-policy', 'Delivery Policy'], ['/#contact', 'Contact']]
       .map(function (x) { return a(x[0], x[1]); }).join('');
     var conn = a('mailto:hr@skelite-talent.com', '📧 hr@skelite-talent.com')
