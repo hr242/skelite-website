@@ -22,6 +22,7 @@
     ops:      'https://rzp.io/rzp/skelite-hr-operations-pack',
     bgv:      'https://rzp.io/rzp/skelite-bgv-pack',
     hrbp:     'https://rzp.io/rzp/skelite-hrbp-pack',
+    filing:   'https://rzp.io/rzp/skelite-statutory-filing-pack',
     /* Created and tested 25 Oct 2026. Both pages loaded as a buyer would see
        them and both showed Pay 599.00 before these URLs were written here. */
     letters:  'https://rzp.io/rzp/skelite-hr-letters-library',
@@ -36,7 +37,7 @@
 
   var BUNDLES = [
     { best: true, title: 'Complete HR Toolkit', price: '₹2,999',
-      desc: 'All 16 packs. 223 editable Word and Excel files. Everything below, together. Worth ₹9,584 if bought pack by pack.',
+      desc: 'All 17 packs. 241 editable Word and Excel files. Everything below, together. Worth ₹9,584 if bought pack by pack.',
       btn: 'Buy Now · ₹2,999', url: RZP.complete },
     { best: false, title: 'Starter Kit', price: '₹1,499',
       desc: 'Talent Acquisition, Onboarding, and Compliance &amp; Policy. Hire, onboard and stay compliant through your first 50 people. Worth ₹1,797 separately.',
@@ -44,7 +45,7 @@
   ];
 
   var PACKS = [
-    { n:'Talent Acquisition Pack', f:19, url:RZP.ta, prev:'/talent-acquisition-pack.pdf',
+    { n:'Talent Acquisition Pack', f:21, url:RZP.ta, prev:'/talent-acquisition-pack.pdf',
       d:'Requisition to offer. Job description templates, a structured interview question bank, candidate scorecards, offer letters, and a hiring tracker with cost-per-hire built in.' },
     { n:'Onboarding Pack', f:18, url:RZP.onb, prev:'/onboarding-pack.pdf',
       d:'Appointment letter to confirmation. Day 1 induction agenda, document collection checklist, IT asset allocation, statutory enrolment guide, 30-60-90 day plan and the probation review kit.',
@@ -60,7 +61,7 @@
       d:'Salary structure templates, a CTC calculator, payslip format, monthly payroll checklist, full and final settlement, and a Code on Wages restructuring guide.' },
     { n:'Leave &amp; Attendance Pack', f:13, url:RZP.leave, prev:'/leave-and-attendance-pack.pdf',
       d:'Leave and attendance policies, a holiday calendar with state-by-state guidance, overtime and comp-off policy, leave balance and accrual tracker, and an attendance register.' },
-    { n:'HR Operations Pack', f:14, url:RZP.ops, prev:'/hr-operations-pack.pdf',
+    { n:'HR Operations Pack', f:16, url:RZP.ops, prev:'/hr-operations-pack.pdf',
       d:'Statutory registers guide, HR SOP manual, employee file structure, exit and offboarding process with interview kit, HR audit checklist, and an operations dashboard.' },
     { n:'BGV Pack', f:7, url:RZP.bgv, prev:'/bgv-pack.pdf',
       d:'Background verification policy, a DPDP-compliant candidate consent form, verification checklists, adverse findings process, and a vendor agreement with a data processing schedule.' },
@@ -76,8 +77,10 @@
       d:'What ESOPs are, what the Companies Act actually requires, and what they cost your employee in tax. Scheme document, grant letter and a plain English explainer to send with it. The tracker flags any grant that breaks the one year vesting rule, and works out which tax deferral window applies from the allotment date. Written against s.62(1)(b) and Rule 12 as they stand in 2026.' },
     { n:'Agreements Pack', f:9, url:RZP.agr, prev:'/agreements-pack.pdf',
       d:'NDAs, consultant agreement, internship agreement, confidentiality and IP assignment, fixed term employment, and a register that flags what was never signed back. There is no post-employment non-compete anywhere in this pack, because section 27 of the Indian Contract Act makes one void however carefully it is drafted. You get the three restraints that actually work instead, plus the contractor misclassification test that is the most expensive mistake in this area.' },
-    { n:'Corporate Communication Pack', f:10, url:RZP.comm, prev:'/corporate-communication-pack.pdf',
-      d:'The communication handbook you publish to your company, plus writing, email and meeting standards, and ready templates for the announcements every company ends up making. Includes a change playbook and a sensitive communication file covering what you may and may not say during a POSH matter, a retrenchment or an investigation. No invented statistics anywhere in it.' }
+    { n:'Corporate Communication Pack', f:12, url:RZP.comm, prev:'/corporate-communication-pack.pdf',
+      d:'Two conversation books and ten working files. The Corporate Conversations Book is twenty real situations written out as dialogue, from disagreeing with your boss to the client call that is going badly, with 450 phrases shown in use. The Weight of Words is thirty-six HR conversations from the first sourcing call to retirement, including the ones nobody has a script for, plus the eighteen sentences that protect you in an investigation. Then the handbook you publish to your company, writing, email and meeting standards, announcement templates, a change playbook and a sensitive communication file. Around 50,000 words.' },
+    { n:'Statutory Filing &amp; Returns Pack', f:12, url:RZP.filing, prev:'/statutory-filing-pack.pdf',
+      d:'Every other pack tells you what to write. This one tells you what to file, when, on which portal, and what it costs when you miss it. Monthly, quarterly, annual and event-driven runbooks. A twelve-month filing calendar, a tracker that calculates days late, a twenty-four point health check, and a penalty calculator that applies the published EPF, ESI and TDS bands to a filing you have already missed. Every date verified in November 2026, and where a rate varies by state it says so rather than printing a number that is wrong for you.' }
   ];
 
   var STRIP = [
@@ -124,7 +127,7 @@
     h += '<div class="tk-head">';
     h += '<div class="tk-eyebrow">HR TOOLKIT · BUY ONLINE</div>';
     h += '<' + (opts.h1 ? 'h1' : 'h2') + ' class="tk-headline">The HR systems we build for clients. Ready to use today.</' + (opts.h1 ? 'h1' : 'h2') + '>';
-    h += '<p class="tk-sub">223 editable Word and Excel files, written against the Labour Codes as they stand in 2026. Every template carries a filled Indian example. No call required. From ₹599.</p>';
+    h += '<p class="tk-sub">241 editable Word and Excel files, written against the Labour Codes as they stand in 2026. Every template carries a filled Indian example. No call required. From ₹599.</p>';
     h += '</div>';
 
     h += '<div class="tk-strip">';
