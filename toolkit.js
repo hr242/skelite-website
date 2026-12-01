@@ -12,11 +12,12 @@
   var RZP = {
     complete: 'https://rzp.io/rzp/skelite-complete-hr-toolkit',
     starter:  'https://rzp.io/rzp/skelite-hr-toolkit-starter-kit',
+    labour:   'https://rzp.io/rzp/skelite-labour-code-bundle',
     ta:       'https://rzp.io/rzp/skelite-talent-acquisition-pac',
     onb:      'https://rzp.io/rzp/skelite-onboarding-pack',
     perf:     'https://rzp.io/rzp/skelite-performance-pack',
     eng:      'https://rzp.io/rzp/skelite-engagement-pack',
-    comp:     'https://rzp.io/rzp/skelite-compliance-and-policy-',
+    comp:     'https://rzp.io/rzp/skelite-compliance-and-policy',
     pay:      'https://rzp.io/rzp/skelite-payroll-and-compensati',
     leave:    'https://rzp.io/rzp/skelite-leave-and-attendance-p',
     ops:      'https://rzp.io/rzp/skelite-hr-operations-pack',
@@ -41,7 +42,10 @@
       btn: 'Buy Now · ₹2,999', url: RZP.complete },
     { best: false, title: 'Starter Kit', price: '₹1,499',
       desc: 'Talent Acquisition, Onboarding, and Compliance &amp; Policy. Hire, onboard and stay compliant through your first 50 people. Worth ₹1,797 separately.',
-      btn: 'Buy Now · ₹1,499', url: RZP.starter }
+      btn: 'Buy Now · ₹1,499', url: RZP.starter },
+    { best: false, title: 'Labour Code Compliance Bundle', price: '₹999',
+      desc: '36 files, arranged in the order you actually do them. The appointment letter the OSH Code now requires, the registers, the wage restructuring, discipline and exit, and the filing calendar. Starts by telling you which parts do not apply to you yet.',
+      btn: 'Buy Now · ₹999', url: RZP.labour }
   ];
 
   var PACKS = [
@@ -144,7 +148,7 @@
 
     h += '<div class="tk-delivery">' +
       '<div class="tk-delivery-t">How delivery works</div>' +
-      '<p>Pay by card, UPI or netbanking. We then share a private Google Drive folder with the email address you give at checkout, usually within 4 working hours. Orders placed in the evening or on a Sunday arrive the next working morning.</p>' +
+      '<p>Pay by card, UPI or netbanking. We then share a private Google Drive folder with the email address you give at checkout, normally the same day and always within 24 hours of your payment being confirmed. If we miss that, you may choose a full refund or immediate delivery.</p>' +
       '<p>The folder is yours. Download everything, keep it, use it on as many of your own hires as you like.</p>' +
       '</div>';
 
