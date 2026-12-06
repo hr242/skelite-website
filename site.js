@@ -72,7 +72,7 @@
                ['/#hr-advisory', 'HR Compliance &amp; Policy'], ['/hr-toolkit', 'HR Toolkit']]
       .map(function (x) { return a(x[0], x[1]); }).join('');
     var comp = [['/for-consultants', 'For HR Consultants'], ['/fraud-warning', 'Beware of Recruitment Fraud'], ['/privacy-policy', 'Privacy Policy'], ['/refund-policy', 'Refund &amp; Cancellation Policy'],
-                ['/delivery-policy', 'Delivery Policy'], ['/#contact', 'Contact']]
+                ['/delivery-policy', 'Delivery Policy'], ['/terms-of-use', 'Terms of Use'], ['/#contact', 'Contact']]
       .map(function (x) { return a(x[0], x[1]); }).join('');
     var conn = a('mailto:hr@skelite-talent.com', '📧 hr@skelite-talent.com')
       + a('tel:+918103108993', '📞 Contact')
@@ -85,7 +85,7 @@
       +     '<p class="sv-tag">Elite Minds. Exceptional Matches.<br/>Fast. Focused. People-First.</p>'
       +     '<div class="sv-grieve"><strong>Customer care &amp; grievance officer</strong><br/>Esha Dubey<br/>'
       +       a('mailto:hr@skelite-talent.com', 'hr@skelite-talent.com') + '<br/>'
-      +       'We acknowledge every complaint within 48 hours and resolve it within 30 days.</div>'
+      +       'We acknowledge every complaint within 48 hours and resolve it within one month.</div>'
       +   '</div>'
       +   '<div><h4>Hiring</h4>' + hiring + '</div>'
       +   '<div><h4>HR Services</h4>' + hrs + '</div>'
@@ -94,9 +94,9 @@
       + '</div>'
       + '<div class="sv-bottom"><div class="sv-bottom-row">'
       +   '<div class="sv-copy">© 2025–26 SKelite Talent Partners. All rights reserved.</div>'
-      +   '<div class="sv-legal">' + a('/fraud-warning', 'Beware of Recruitment Fraud') + a('/privacy-policy', 'Privacy Policy') + a('/refund-policy', 'Refund &amp; Cancellation') + a('/delivery-policy', 'Delivery') + '</div>'
+      +   '<div class="sv-legal">' + a('/fraud-warning', 'Beware of Recruitment Fraud') + a('/privacy-policy', 'Privacy Policy') + a('/refund-policy', 'Refund &amp; Cancellation') + a('/delivery-policy', 'Delivery') + a('/terms-of-use', 'Terms') + '</div>'
       + '</div>'
-      + '<div class="sv-note"><div class="l1">All pricing in INR · GST extra where applicable · Final commercials subject to scope discussion</div>'
+      + '<div class="sv-note"><div class="l1">Recruitment and HR service pricing is in INR, GST extra where applicable, final commercials subject to scope discussion. HR Toolkit prices are the full amount payable, with no GST added at checkout.</div>'
       +   '<div class="l2">*Replacement guarantee is subject to role, engagement tier, and conditions agreed upfront at the time of engagement. Applicable within a defined period post-joining. Please speak to us for full details applicable to your specific engagement.</div></div>'
       + '</div></div></footer>';
   }
